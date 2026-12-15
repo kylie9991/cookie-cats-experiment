@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="410" viewBox="0 0 960 410"><rect width="100%" height="100%" fill="#f3f6fa" rx="18"/><rect width="100%" height="95" fill="#362861"/><g font-family="Arial, sans-serif"><text x="32" y="41" font-weight="bold" font-size="25" fill="white">Cookie Cats    /    Изменение удержания</text><text x="32" y="72" font-size="16" fill="white">Барьер на уровне 40 вместо 30. Разница долей в процентных пунктах и 95% бутстрэп-интервалы.</text>
+<rect x="185.0" y="130" width="2" height="188" fill="#d3deeb" rx="4"/>
+<text x="175.0" y="344" fill="#193349" font-size="16">-1.5</text>
+<rect x="335" y="130" width="2" height="188" fill="#d3deeb" rx="4"/>
+<text x="325" y="344" fill="#193349" font-size="16">-1</text>
+<rect x="485.0" y="130" width="2" height="188" fill="#d3deeb" rx="4"/>
+<text x="475.0" y="344" fill="#193349" font-size="16">-0.5</text>
+<rect x="635" y="130" width="2" height="188" fill="#28394d" rx="4"/>
+<text x="625" y="344" fill="#193349" font-size="16">0</text>
+<rect x="785.0" y="130" width="2" height="188" fill="#d3deeb" rx="4"/>
+<text x="775.0" y="344" fill="#193349" font-size="16">0.5</text>
+<text x="32" y="185" fill="#193349" font-size="19">День 1</text>
+<rect x="261.7325" y="177" width="392.1207" height="6" fill="#7b70bd" rx="4"/>
+<circle cx="457.84490000000005" cy="180" r="9" fill="#7b70bd"/>
+<text x="818" y="185" fill="#7b70bd" font-size="19">-0.59 п. п.</text>
+<text x="32" y="280" fill="#193349" font-size="19">День 7</text>
+<rect x="236.1347" y="272" width="305.78040000000004" height="6" fill="#b13d4c" rx="4"/>
+<circle cx="388.961" cy="275" r="9" fill="#b13d4c"/>
+<text x="818" y="280" fill="#b13d4c" font-size="19">-0.82 п. п.</text>
+<text x="32" y="385" fill="#193349" font-size="16">На седьмой день весь интервал ниже нуля. Перед решением нужно проверить распределение игроков.</text>
+</g></svg>
